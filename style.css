@@ -1,0 +1,125 @@
+  /* 1. RESET E REGRAS GERAIS */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    
+    /* Rola a página suavemente ao clicar nos links do menu */
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    body {
+        background-color: #0d0e12; /* Fundo grafite quase preto, ultra moderno */
+        color: #f3f4f6;            /* Texto principal em branco suave */
+        line-height: 1.6;
+        padding: 20px;
+    }
+    
+    /* 2. CABEÇALHO E MENU DE NAVEGAÇÃO (HEADER & NAV) */
+    header {
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 40px;
+        padding-bottom: 25px;
+        border-bottom: 1px solid #22252e; /* Linha divisória fina e muito discreta */
+    }
+    
+    header h1 {
+        font-size: 22px;
+        color: #ffffff;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        font-weight: 600;
+    }
+    
+    /* Estilização da barra de navegação */
+    header nav {
+        margin-top: 20px;
+        display: block;
+    }
+        
+    .he {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #22252e; /* Importante: adicione uma cor de fundo para o texto do site não passar "por baixo" visivelmente */
+      z-index: 1000; /* Garante que o menu vai ficar em cima de qualquer outro conteúdo */
+      border-radius: 10px;
+      /* Opcional: Adiciona uma sombrinha leve para dar efeito de profundidade ao rolar */
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+      }
+
+    
+    /* Links do menu */
+    header nav a {
+        color: #9ca3af; /* Cinza neutro fosco */
+        text-decoration: none;
+        margin: 5px 10px;
+        font-size: 13px;
+        font-weight: 500;
+        display: inline-block;
+        transition: color 0.2s ease; /* Efeito suave ao passar o dedo/mouse */
+    }
+    
+    /* Quando o link é selecionado ou ganha foco */
+    header nav a:hover, header nav a:active {
+        color: #ffffff; /* Fica branco puro, indicando destaque */
+    }
+    
+    /* 3. SEÇÕES (ESTILO DOS CARDS) */
+    section {
+        background-color: #15171e; /* Card um tom acima do fundo, discreto */
+        margin-bottom: 25px;
+        padding: 24px;
+        border-radius: 8px;        /* Cantos suavemente lapidados (estilo premium) */
+        border: 1px solid #22252e; /* Contorno cirúrgico e elegante */
+    }
+    
+    /* Títulos das etapas (Substitui o colorido por sofisticação) */
+    section h2 {
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 14px;
+        letter-spacing: 0.5px;
+    }
+    
+    /* Estilização dos textos explicativos */
+    section p {
+        color: #d1d5db; /* Cinza claro com excelente leitura */
+        font-size: 14.5px;
+        margin-bottom: 15px;
+        text-align: justify; /* Garante alinhamento perfeito nas laterais */
+    }
+    
+    /* 4. LISTAS (ORGANIZAÇÃO DE DICAS) */
+    ol, ul {
+        margin-left: 20px;
+        margin-bottom: 15px;
+        color: #9ca3af;
+    }
+    
+    li {
+        margin-bottom: 8px;
+        font-size: 13.5px;
+        color: #9ca3af;
+    }
+    
+    /* 5. RODAPÉ (FOOTER) */
+    footer {
+        text-align: center;
+        margin-top: 50px;
+        padding: 20px 0;
+        border-top: 1px solid #15171e;
+    }
+    
+    footer p {
+        color: #4b5563; /* Cinza escuro para deixar o crédito discreto */
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+    
